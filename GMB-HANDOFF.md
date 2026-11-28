@@ -12,7 +12,7 @@ Complete the remaining code-backed SEO/GEO plan for the existing Houston mobile 
 - Street address: 18726 University Blvd, Sugar Land, TX 77479
 - Phone: +1 346-489-2266
 - Domain: sugarlandcardetailing.shop
-- Booking: https://cal.com/sumitdatta/auto-detail-service
+- Booking: https://sugarlandcardetailing.shop/scheduling
 - Deployment: GitHub `DaInfernalCoder/freshride-mobile` connected to Vercel project `freshride-mobile`
 - Service-area business: no public street address
 
