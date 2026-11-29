@@ -21,3 +21,4 @@ node_modules
 /assets/fonts/OFL-Manrope.txt
 /assets/fonts/OFL-BarlowCondensed.txt
 .github
+markdown.mjs
