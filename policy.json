@@ -1,14 +1,20 @@
 {
   "config": {
-    "cleanUrls": true,
-    "trailingSlash": false,
     "headers": [
       {
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -17,6 +23,10 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
           }
         ]
       },
@@ -28,6 +38,128 @@
             "value": "public, max-age=31536000, immutable"
           }
         ]
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/areas",
+        "destination": "/locations/",
+        "permanent": true
+      },
+      {
+        "source": "/areas/(.*)",
+        "destination": "/locations/",
+        "permanent": true
+      },
+      {
+        "source": "/sitemap",
+        "destination": "/",
+        "permanent": true
+      },
+      {
+        "source": "/pricing",
+        "destination": "/services/",
+        "permanent": true
+      },
+      {
+        "source": "/services",
+        "destination": "/services/",
+        "permanent": true
+      },
+      {
+        "source": "/about",
+        "destination": "/about/",
+        "permanent": true
+      },
+      {
+        "source": "/contact",
+        "destination": "/contact/",
+        "permanent": true
+      },
+      {
+        "source": "/sugar-land",
+        "destination": "/locations/",
+        "permanent": true
+      },
+      {
+        "source": "/katy",
+        "destination": "/locations/",
+        "permanent": true
+      },
+      {
+        "source": "/cypress",
+        "destination": "/locations/",
+        "permanent": true
+      },
+      {
+        "source": "/pearland",
+        "destination": "/locations/",
+        "permanent": true
+      },
+      {
+        "source": "/the-woodlands",
+        "destination": "/locations/",
+        "permanent": true
+      },
+      {
+        "source": "/services/full-reset",
+        "destination": "/services/interior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/interior",
+        "destination": "/services/interior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/seat-shampooing",
+        "destination": "/services/interior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/steam-cleaning",
+        "destination": "/services/interior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/odor-removal",
+        "destination": "/services/interior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/pet-hair-removal",
+        "destination": "/services/interior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/exterior",
+        "destination": "/services/exterior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/car-waxing",
+        "destination": "/services/exterior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/clay-bar-treatment",
+        "destination": "/services/exterior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/paint-correction",
+        "destination": "/services/exterior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/ceramic-coating",
+        "destination": "/services/exterior-car-detailing/",
+        "permanent": true
+      },
+      {
+        "source": "/services/engine-detailing",
+        "destination": "/services/exterior-car-detailing/",
+        "permanent": true
       }
     ]
   },
@@ -63,36 +195,7 @@
   ],
   "files": [
     "/about/index.html",
-    "/areas/aliana.html",
-    "/areas/arcola.html",
-    "/areas/beasley.html",
-    "/areas/booth.html",
-    "/areas/cinco-ranch.html",
-    "/areas/crabb.html",
-    "/areas/first-colony.html",
-    "/areas/fort-bend-county.html",
-    "/areas/four-corners.html",
-    "/areas/fresno.html",
-    "/areas/fulshear.html",
-    "/areas/greatwood.html",
-    "/areas/houston.html",
-    "/areas/index.html",
-    "/areas/meadows-place.html",
-    "/areas/mission-bend.html",
-    "/areas/missouri-city.html",
-    "/areas/needville.html",
-    "/areas/new-territory.html",
-    "/areas/orchard.html",
-    "/areas/pecan-grove.html",
-    "/areas/richmond.html",
-    "/areas/riverstone.html",
-    "/areas/rosenberg.html",
-    "/areas/sharpstown.html",
-    "/areas/sienna.html",
-    "/areas/simonton.html",
-    "/areas/stafford.html",
-    "/areas/telfair.html",
-    "/areas/thompsons.html",
+    "/aec9c8795365b370d28956f65c816596.txt",
     "/assets/favicon.svg",
     "/assets/fonts/barlow-600.woff2",
     "/assets/fonts/barlow-700.woff2",
@@ -128,6 +231,21 @@
     "/assets/result-wheel-800.webp",
     "/assets/result-wheel-96.webp",
     "/assets/result-wheel.jpg",
+    "/assets/seo/sl-hero-car-1000.webp",
+    "/assets/seo/sl-hero-car-800.webp",
+    "/assets/seo/sl-hero-car-900.webp",
+    "/assets/seo/sl-process-1000.webp",
+    "/assets/seo/sl-process-800.webp",
+    "/assets/seo/sl-process-900.webp",
+    "/assets/seo/sl-result-finish-1000.webp",
+    "/assets/seo/sl-result-finish-800.webp",
+    "/assets/seo/sl-result-finish-900.webp",
+    "/assets/seo/sl-result-interior-1000.webp",
+    "/assets/seo/sl-result-interior-800.webp",
+    "/assets/seo/sl-result-interior-900.webp",
+    "/assets/seo/sl-result-wheel-1000.webp",
+    "/assets/seo/sl-result-wheel-800.webp",
+    "/assets/seo/sl-result-wheel-900.webp",
     "/assets/service-exterior-1200.webp",
     "/assets/service-exterior-1600.webp",
     "/assets/service-exterior-480.webp",
@@ -146,40 +264,48 @@
     "/assets/service-interior-800.webp",
     "/assets/service-interior-96.webp",
     "/assets/service-interior.jpg",
+    "/blog/index.html",
+    "/blog/is-a-detail-worth-it-before-you-sell-your-car/index.html",
+    "/blog/lovebugs-and-bug-splatter-how-to-remove-them/index.html",
+    "/blog/pet-hair-kid-spills-and-cabin-odors/index.html",
     "/contact/index.html",
     "/content-pages.css",
-    "/cypress.html",
+    "/faq/index.html",
     "/fonts.css",
+    "/gallery/index.html",
     "/header-contrast.css",
     "/index.html",
-    "/katy.html",
     "/llms.txt",
-    "/pearland.html",
+    "/locations/first-colony-sugar-land-tx/exterior-car-detailing-first-colony/index.html",
+    "/locations/first-colony-sugar-land-tx/headlight-restoration-first-colony/index.html",
+    "/locations/first-colony-sugar-land-tx/index.html",
+    "/locations/first-colony-sugar-land-tx/interior-car-detailing-first-colony/index.html",
+    "/locations/first-colony-sugar-land-tx/mobile-car-wash-first-colony/index.html",
+    "/locations/greatwood-sugar-land-tx/exterior-car-detailing-greatwood/index.html",
+    "/locations/greatwood-sugar-land-tx/headlight-restoration-greatwood/index.html",
+    "/locations/greatwood-sugar-land-tx/index.html",
+    "/locations/greatwood-sugar-land-tx/interior-car-detailing-greatwood/index.html",
+    "/locations/greatwood-sugar-land-tx/mobile-car-wash-greatwood/index.html",
+    "/locations/index.html",
+    "/locations/stafford-tx/exterior-car-detailing-stafford/index.html",
+    "/locations/stafford-tx/headlight-restoration-stafford/index.html",
+    "/locations/stafford-tx/index.html",
+    "/locations/stafford-tx/interior-car-detailing-stafford/index.html",
+    "/locations/stafford-tx/mobile-car-wash-stafford/index.html",
     "/portfolio-components.css",
     "/portfolio-components.js",
-    "/pricing.html",
+    "/privacy-policy/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/seo-pages.css",
-    "/services/car-waxing.html",
-    "/services/ceramic-coating.html",
-    "/services/clay-bar-treatment.html",
-    "/services/engine-detailing.html",
-    "/services/exterior.html",
-    "/services/full-reset.html",
-    "/services/headlight-restoration.html",
+    "/services/exterior-car-detailing/index.html",
+    "/services/headlight-restoration/index.html",
     "/services/index.html",
-    "/services/interior.html",
-    "/services/mobile-car-wash.html",
-    "/services/odor-removal.html",
-    "/services/paint-correction.html",
-    "/services/pet-hair-removal.html",
-    "/services/seat-shampooing.html",
-    "/services/steam-cleaning.html",
+    "/services/interior-car-detailing/index.html",
+    "/services/mobile-car-wash/index.html",
+    "/site-theme.css",
     "/sitemap.xml",
-    "/sitemap/index.html",
-    "/styles.css",
-    "/sugar-land.html",
-    "/the-woodlands.html"
+    "/styles.css"
   ]
 }

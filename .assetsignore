@@ -22,3 +22,16 @@ node_modules
 /assets/fonts/OFL-BarlowCondensed.txt
 .github
 markdown.mjs
+scripts
+/seo
+*.md
+*.py
+GMB-INFO.txt
+vercel.json
+business-photos
+cover-photos
+storefront-photos
+logo
+Icon*
+screenshots
+Products and Services.md
